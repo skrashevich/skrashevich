@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="138" viewBox="0 0 900 138" role="img" aria-labelledby="title desc">
+  <title id="title">Quasar Bridge</title>
+  <desc id="desc">Extensible voice AI gateway. Native speaker functions, local and cloud models, and smart home integrations.</desc>
+  <rect x=".5" y=".5" width="899" height="137" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="23" y="25" width="88" height="88" rx="17" fill="#e8f1f7"/>
+  <g fill="none" stroke="#176f9b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41 69h9l7-17 10 33 10-33 7 17h10"/>
+    <path d="M42 92h50" stroke-width="1.5" opacity=".65"/>
+    <circle cx="41" cy="69" r="2.5"/><circle cx="94" cy="69" r="2.5"/>
+  </g>
+  <g font-family="Inter,-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+    <text x="134" y="43" font-size="11" font-weight="600" letter-spacing="1.9" fill="#176f9b">FLAGSHIP PROJECT</text>
+    <text x="132" y="79" font-size="32" font-weight="700" fill="#172334">Quasar Bridge</text>
+    <text x="134" y="109" font-size="16" fill="#45566a">Voice AI gateway · Native speaker features · Plugin ecosystem</text>
+    <path d="M817 69 h43 m-11 -11 11 11 -11 11" fill="none" stroke="#176f9b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
