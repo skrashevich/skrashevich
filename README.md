@@ -23,22 +23,31 @@ I build open-source software for real-time media, voice assistants, smart device
 
 [Project](https://github.com/skrashevich/quasar-bridge) · [Documentation](https://github.com/skrashevich/quasar-bridge/wiki) · [Plugin catalogue](https://github.com/skrashevich/quasar-bridge-plugins)
 
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/skrashevich/double-take"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/double-take-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/double-take-light.svg"><img alt="Double Take: Face recognition &amp; automation; Maintained fork" src="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/double-take-light.svg" width="440"></picture></a></td>
+    <td width="50%"><a href="https://github.com/skrashevich/botmux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/botmux-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/botmux-light.svg"><img alt="Botmux: Multi-bot gateway; Protocol bridges &amp; LLM routing" src="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/botmux-light.svg" width="440"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/skrashevich/station-airplay"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/station-airplay-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/station-airplay-light.svg"><img alt="Station AirPlay: Pure Go AirPlay receiver; Standalone or embeddable" src="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/station-airplay-light.svg" width="440"></picture></a></td>
+    <td width="50%"><a href="https://github.com/skrashevich/svkexe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/svkexe-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/svkexe-light.svg"><img alt="svkexe: Self-hosted Linux workspaces; Persistent VMs &amp; AI agents" src="https://raw.githubusercontent.com/skrashevich/skrashevich/main/assets/svkexe-light.svg" width="440"></picture></a></td>
+  </tr>
+</table>
+
 ## Audio & real-time media
 
 | Project | Focus |
 | :--- | :--- |
-| [station-airplay](https://github.com/skrashevich/station-airplay) | AirPlay receiver for smart speakers |
 | [go-opus](https://github.com/skrashevich/go-opus) | Opus audio codec in Go |
 | [go-aac](https://github.com/skrashevich/go-aac) | AAC audio decoding in Go |
 | [go2rtc](https://github.com/AlexxIT/go2rtc) | Upstream contributions to real-time media streaming |
 
-## Infrastructure & developer tools
+## Developer tools & testing
 
 | Project | Focus |
 | :--- | :--- |
-| [botmux](https://github.com/skrashevich/botmux) | Telegram bot gateway, protocol bridges and intelligent routing |
-| [svkexe](https://github.com/skrashevich/svkexe) | Self-hosted development environments and AI coding agents |
-| [Double Take](https://github.com/skrashevich/double-take) | Face recognition integration and automation |
 | [telegram-mock-ai](https://github.com/skrashevich/telegram-mock-ai) | LLM-powered mock Telegram Bot API for testing |
 
 ---
