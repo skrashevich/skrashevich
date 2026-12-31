@@ -6,8 +6,8 @@
 
 I build open-source software for real-time media, voice assistants, smart devices and self-hosted infrastructure. My focus is on practical systems that stay useful, extensible and under their users' control.
 
-![GitRanks worldwide stars rank](https://gitranks.com/badge/user/skrashevich/rank.svg?by=stars&scope=global)
-![GitRanks worldwide Go rank](https://gitranks.com/badge/user/skrashevich/language-rank.svg?language=Go&scope=global)
+[![GitRanks worldwide stars rank](https://gitranks.com/badge/user/skrashevich/rank.svg?by=stars&scope=global)](https://gitranks.com/profile/skrashevich)
+[![GitRanks worldwide Go rank](https://gitranks.com/badge/user/skrashevich/language-rank.svg?language=Go&scope=global)](https://gitranks.com/profile/skrashevich)
 
 ## Featured project
 
